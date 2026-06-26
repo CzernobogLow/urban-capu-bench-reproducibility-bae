@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite the associated Urban-CAPU-Bench manuscript and archive."
+title: "Urban-CAPU-Bench Reproducibility Package"
+doi: "10.5281/zenodo.20916255"
+url: "https://doi.org/10.5281/zenodo.20916255"
+date-released: "2026-06-26"
+authors:
+  - family-names: "Luo"
+    given-names: "Chuanxu"
+  - family-names: "Luo"
+    given-names: "Yuanting"
+  - family-names: "Yao"
+    given-names: "Haoyi"
+  - family-names: "Yang"
+    given-names: "Yuqin"
+type: dataset
+license: "CC-BY-4.0"
+keywords:
+  - urban air pollution
+  - source inversion
+  - building geometry
+  - uncertainty calibration
+  - reproducibility

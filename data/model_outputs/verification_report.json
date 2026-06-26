@@ -1,0 +1,498 @@
+﻿{
+  "summary": {
+    "total": 54,
+    "verified": 53,
+    "suspicious": 0,
+    "hallucinated": 1,
+    "skipped": 0,
+    "integrity_score": 0.981
+  },
+  "results": [
+    {
+      "cite_key": "willard2022integrating",
+      "title": "Integrating Scientific Knowledge with Machine Learning for Engineering and Environmental Systems",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Integrating Scientific Knowledge with Machine Learning for Engineering and Environmental Systems'",
+      "relevance_score": 0.72
+    },
+    {
+      "cite_key": "shen2023differentiable",
+      "title": "Differentiable modelling to unify machine learning and physical models for geosciences",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Differentiable modelling to unify machine learning and physical models for geosciences'",
+      "relevance_score": 0.7
+    },
+    {
+      "cite_key": "concas2021lowcost",
+      "title": "Low-Cost Outdoor Air Quality Monitoring and Sensor Calibration",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Low-Cost Outdoor Air Quality Monitoring and Sensor Calibration'",
+      "relevance_score": 0.56
+    },
+    {
+      "cite_key": "dunbar2021calibration",
+      "title": "Calibration and Uncertainty Quantification of Convective Parameters in an Idealized GCM",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Calibration and Uncertainty Quantification of Convective Parameters in an Idealized GCM'",
+      "relevance_score": 0.38
+    },
+    {
+      "cite_key": "bell2023performance",
+      "title": "Performance of Continuous Emission Monitoring Solutions under a Single-Blind Controlled Testing Protocol",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Performance of Continuous Emission Monitoring Solutions under a Single-Blind Controlled Testing Protocol'",
+      "relevance_score": 0.82
+    },
+    {
+      "cite_key": "wang2023experts",
+      "title": "An Expert's Guide to Training Physics-informed Neural Networks",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via DataCite: 'An Expert's Guide to Training Physics-informed Neural Networks'",
+      "relevance_score": 0.78
+    },
+    {
+      "cite_key": "salim2018microscale",
+      "title": "The microscale obstacle-resolving meteorological model MITRAS v2.0: model theory",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'The microscale obstacle-resolving meteorological model MITRAS v2.0: model theory'",
+      "relevance_score": 0.68
+    },
+    {
+      "cite_key": "berrone2023enforcing",
+      "title": "Enforcing Dirichlet boundary conditions in physics-informed neural networks and variational physics-informed neural networks",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Enforcing Dirichlet boundary conditions in physics-informed neural networks and variational physics-informed neural networks'",
+      "relevance_score": 0.9
+    },
+    {
+      "cite_key": "catlett2020measuring",
+      "title": "Measuring Cities with Software-Defined Sensors",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Measuring Cities with Software-Defined Sensors'",
+      "relevance_score": 0.74
+    },
+    {
+      "cite_key": "sharma2023stiffpdes",
+      "title": "Stiff-PDEs and Physics-Informed Neural Networks",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Stiff-PDEs and Physics-Informed Neural Networks'",
+      "relevance_score": 0.6
+    },
+    {
+      "cite_key": "riddick2022cautionary",
+      "title": "A cautionary report of calculating methane emissions using low-cost fence-line sensors",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'A cautionary report of calculating methane emissions using low-cost fence-line sensors'",
+      "relevance_score": 0.76
+    },
+    {
+      "cite_key": "rutherford2023evaluating",
+      "title": "Evaluating methane emission quantification performance and uncertainty of aerial technologies via high-volume single-blind controlled releases",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Evaluating methane emission quantification performance and uncertainty of aerial technologies via high-volume single-blind controlled releases'",
+      "relevance_score": 0.76
+    },
+    {
+      "cite_key": "ilonze2024assessing",
+      "title": "Assessing the Progress of the Performance of Continuous Monitoring Solutions under a Single-Blind Controlled Testing Protocol",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Assessing the Progress of the Performance of Continuous Monitoring Solutions under a Single-Blind Controlled Testing Protocol'",
+      "relevance_score": 0.84
+    },
+    {
+      "cite_key": "daniels2024detection",
+      "title": "Detection, localization, and quantification of single-source methane emissions on oil and gas production sites using point-in-space continuous monitoring systems",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Detection, localization, and quantification of single-source methane emissions on oil and gas production sites using point-in-space continuous monitoring systems'",
+      "relevance_score": 0.88
+    },
+    {
+      "cite_key": "sharma2023hyperparameter",
+      "title": "Hyperparameter selection for physics-informed neural networks (PINNs) \u2013 Application to discontinuous heat conduction problems",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Hyperparameter selection for physics-informed neural networks (PINNs) \u2013 Application to discontinuous heat conduction problems'",
+      "relevance_score": 0.58
+    },
+    {
+      "cite_key": "day2024point",
+      "title": "Point Sensor Networks Struggle to Detect and Quantify Short Controlled Releases at Oil and Gas Sites",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Point Sensor Networks Struggle to Detect and Quantify Short Controlled Releases at Oil and Gas Sites'",
+      "relevance_score": 0.82
+    },
+    {
+      "cite_key": "pasquier2023latticeboltzmannbased",
+      "title": "A Lattice-Boltzmann-based modelling chain for traffic-related atmospheric pollutant dispersion at the local urban scale",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'A Lattice-Boltzmann-based modelling chain for traffic-related atmospheric pollutant dispersion at the local urban scale'",
+      "relevance_score": 0.73
+    },
+    {
+      "cite_key": "bagkis2025evolving",
+      "title": "Evolving trends in application of low-cost air quality sensor networks: challenges and future directions",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Evolving trends in application of low-cost air quality sensor networks: challenges and future directions'",
+      "relevance_score": 0.58
+    },
+    {
+      "cite_key": "hart2023solving",
+      "title": "Solving High-Dimensional Inverse Problems with Auxiliary Uncertainty via Operator Learning with Limited Data",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via DataCite: 'Solving High-Dimensional Inverse Problems with Auxiliary Uncertainty via Operator Learning with Limited Data'",
+      "relevance_score": 0.66
+    },
+    {
+      "cite_key": "ilonze2024assessing",
+      "title": "Assessing the progress of the performance ofcontinuous monitoring solutions undersingle-blind controlled testing protocol",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Assessing the progress of the performance ofcontinuous monitoring solutions undersingle-blind controlled testing protocol'",
+      "relevance_score": 0.84
+    },
+    {
+      "cite_key": "chen2024comparing",
+      "title": "Comparing Continuous Methane Monitoring Technologies for High-Volume Emissions: A Single-Blind Controlled Release Study",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Comparing Continuous Methane Monitoring Technologies for High-Volume Emissions: A Single-Blind Controlled Release Study'",
+      "relevance_score": 0.82
+    },
+    {
+      "cite_key": "newman2025probabilistic",
+      "title": "Probabilistic inversion modeling of gas emissions: A gradient-based MCMC estimation of Gaussian plume parameters",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Probabilistic inversion modeling of gas emissions: A gradient-based MCMC estimation of Gaussian plume parameters'",
+      "relevance_score": 0.86
+    },
+    {
+      "cite_key": "zhivkov2025digital",
+      "title": "Digital Twin-Based Framework for Real-Time Monitoring and Analysis of Urban Mobile-Source Emissions",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Digital Twin-Based Framework for Real-Time Monitoring and Analysis of Urban Mobile-Source Emissions'",
+      "relevance_score": 0.55
+    },
+    {
+      "cite_key": "blume2024singleblind",
+      "title": "Single-blind detection, localization, and quantification of methane emissions using continuous path-integrated column measurements",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Single-blind detection, localization, and quantification of methane emissions using continuous path-integrated column measurements'",
+      "relevance_score": 0.78
+    },
+    {
+      "cite_key": "mbua2025evaluating",
+      "title": "Evaluating the feasibility of using downwind methods to quantify point source oil and gas emissions using continuously monitoring fence-line sensors",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Evaluating the feasibility of using downwind methods to quantify point source oil and gas emissions using continuously monitoring fence-line sensors'",
+      "relevance_score": 0.78
+    },
+    {
+      "cite_key": "daniels2022methane",
+      "title": "Methane emission detection, localization, and quantification using continuous point-sensors on oil and gas facilities",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Methane emission detection, localization, and quantification using continuous point-sensors on oil and gas facilities'",
+      "relevance_score": 0.88
+    },
+    {
+      "cite_key": "ball2025performance",
+      "title": "Performance evaluation of multi-source methane emission quantification models using fixed-point continuous monitoring systems",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Performance evaluation of multi-source methane emission quantification models using fixed-point continuous monitoring systems'",
+      "relevance_score": 0.84
+    },
+    {
+      "cite_key": "georges2024rbffd",
+      "title": "A RBF-FD Physics-Informed Machine Learning Approach to Air Pollution Source Estimation",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'A RBF-FD Physics-Informed Machine Learning Approach to Air Pollution Source Estimation'",
+      "relevance_score": 0.86
+    },
+    {
+      "cite_key": "horne2026hard",
+      "title": "Hard Constraint Projection in a Physics Informed Neural Network",
+      "status": "hallucinated",
+      "confidence": 0.9,
+      "method": "doi",
+      "details": "DOI 10.34734/FZJ-2025-02453 not found (HTTP 404)",
+      "relevance_score": 0.86
+    },
+    {
+      "cite_key": "kumar2026endtoend",
+      "title": "End-to-end data-driven prediction of urban airflow and pollutant dispersion",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'End-to-end data-driven prediction of urban airflow and pollutant dispersion'",
+      "relevance_score": 0.82
+    },
+    {
+      "cite_key": "ferrari2026hygas",
+      "title": "HyGAS: an Open, Sensor-Agnostic Platform for Multi-Satellite Methane Plume Retrieval, Uncertainty Propagation, and Emission-Rate Estimation",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'HyGAS: an Open, Sensor-Agnostic Platform for Multi-Satellite Methane Plume Retrieval, Uncertainty Propagation, and Emission-Rate Estimation'",
+      "relevance_score": 0.58
+    },
+    {
+      "cite_key": "clark2025uncertainty",
+      "title": "Uncertainty assessment in satellite-based greenhouse gas emissions estimates using emulated atmospheric transport",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via DataCite: 'Uncertainty assessment in satellite-based greenhouse gas emissions estimates using emulated atmospheric transport'",
+      "relevance_score": 0.62
+    },
+    {
+      "cite_key": "daniels2025bayesian",
+      "title": "A Bayesian hierarchical model for methane emission source apportionment",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'A Bayesian hierarchical model for methane emission source apportionment'",
+      "relevance_score": 0.86
+    },
+    {
+      "cite_key": "liu2025sparse",
+      "title": "Sparse Sensor Allocation for Inverse Problems of Detecting Sparse Leaking Emission Sources",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'Sparse sensor allocation for inverse problems of detecting sparse leaking emission sources'",
+      "relevance_score": 0.88
+    },
+    {
+      "cite_key": "ahmad2025spatiotemporal",
+      "title": "Spatiotemporal Air Quality Mapping in Urban Areas Using Sparse Sensor Data, Satellite Imagery, Meteorological Factors, and Spatial Features",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'Spatiotemporal Air Quality Mapping in Urban Areas Using Sparse Sensor Data, Satellite Imagery, Meteorological Factors, and Spatial Features'",
+      "relevance_score": 0.72
+    },
+    {
+      "cite_key": "geng2025fuxiair",
+      "title": "FuXi-Air: Urban Air Quality Forecasting Based on Emission-Meteorology-Pollutant multimodal Machine Learning",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'FuXi-Air: Urban Air Quality Forecasting Based on Emission-Meteorology-Pollutant multimodal Machine Learning'",
+      "relevance_score": 0.48
+    },
+    {
+      "cite_key": "yin2025quality",
+      "title": "Air Quality Prediction with A Meteorology-Guided Modality-Decoupled Spatio-Temporal Network",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'Air Quality Prediction with A Meteorology-Guided Modality-Decoupled Spatio-Temporal Network'",
+      "relevance_score": 0.5
+    },
+    {
+      "cite_key": "zhou2024physicsinformed",
+      "title": "Physics-Informed Neural Networks with Complementary Soft and Hard Constraints for Solving Complex Boundary Navier-Stokes Equations",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'Physics-Informed Neural Networks with Complementary Soft and Hard Constraints for Solving Complex Boundary Navier-Stokes Equations'",
+      "relevance_score": 0.86
+    },
+    {
+      "cite_key": "zhang2023hydrogen",
+      "title": "Hydrogen jet diffusion modeling by using physics-informed graph neural network and sparsely-distributed sensor data",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'Hydrogen jet diffusion modeling by using physics-informed graph neural network and sparsely-distributed sensor data'",
+      "relevance_score": 0.76
+    },
+    {
+      "cite_key": "xue2023impact",
+      "title": "Impact of street canyon morphology on heat and fluid flow-an experimental water tunnel study using simultaneous PIV-LIF technique",
+      "status": "verified",
+      "confidence": 0.895,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Impact of street canyon morphology on heat and fluid flow: An experimental water tunnel study using simultaneous PIV-LIF technique'",
+      "relevance_score": 0.72
+    },
+    {
+      "cite_key": "zhao2023fluid",
+      "title": "Fluid Tunnel Research for Challenges of Urban Climate",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'Fluid tunnel research for challenges of urban climate'",
+      "relevance_score": 0.62
+    },
+    {
+      "cite_key": "navratil2023assessment",
+      "title": "Assessment of Prediction Intervals Using Uncertainty Characteristics Curves",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'Assessment of Prediction Intervals Using Uncertainty Characteristics Curves'",
+      "relevance_score": 0.82
+    },
+    {
+      "cite_key": "rashid2023subspaceconstrained",
+      "title": "Subspace-Constrained Continuous Methane Leak Monitoring and Optimal Sensor Placement",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'Subspace-Constrained Continuous Methane Leak Monitoring and Optimal Sensor Placement'",
+      "relevance_score": 0.88
+    },
+    {
+      "cite_key": "morales2022dual",
+      "title": "Dual Accuracy-Quality-Driven Neural Network for Prediction Interval Generation",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Dual Accuracy-Quality-Driven Neural Network for Prediction Interval Generation'",
+      "relevance_score": 0.66
+    },
+    {
+      "cite_key": "fellini2022high",
+      "title": "High resolution wind-tunnel investigation about the effect of street trees on pollutant concentration and street canyon ventilation",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'High resolution wind-tunnel investigation about the effect of street trees on pollutant concentration and street canyon ventilation'",
+      "relevance_score": 0.72
+    },
+    {
+      "cite_key": "taquet2022mapie",
+      "title": "MAPIE: an open-source library for distribution-free uncertainty quantification",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'MAPIE: an open-source library for distribution-free uncertainty quantification'",
+      "relevance_score": 0.74
+    },
+    {
+      "cite_key": "sukumar2021exact",
+      "title": "Exact imposition of boundary conditions with distance functions in physics-informed deep neural networks",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Exact imposition of boundary conditions with distance functions in physics-informed deep neural networks'",
+      "relevance_score": 0.94
+    },
+    {
+      "cite_key": "lan2021scaling",
+      "title": "Scaling Up Bayesian Uncertainty Quantification for Inverse Problems using Deep Neural Networks",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'Scaling Up Bayesian Uncertainty Quantification for Inverse Problems Using Deep Neural Networks'",
+      "relevance_score": 0.72
+    },
+    {
+      "cite_key": "pulvirenti2020characterization",
+      "title": "CFD characterization of street canyon heating by solar radiation on building walls",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'CFD characterization of street canyon heating by solar radiation on building walls'",
+      "relevance_score": 0.58
+    },
+    {
+      "cite_key": "badas2020flow",
+      "title": "On the Flow Past an Array of Two-Dimensional Street Canyons Between Slender Buildings",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'On the Flow Past an Array of Two-Dimensional Street Canyons Between Slender Buildings'",
+      "relevance_score": 0.66
+    },
+    {
+      "cite_key": "marucci2019stable",
+      "title": "Stable and convective boundary-layer flows in an urban array",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Stable and convective boundary-layer flows in an urban array'",
+      "relevance_score": 0.72
+    },
+    {
+      "cite_key": "marucci2018effect",
+      "title": "Effect of local and upwind stratification on flow and dispersion inside and above a bi-dimensional street canyon",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Effect of local and upwind stratification on flow and dispersion inside and above a bi-dimensional street canyon'",
+      "relevance_score": 0.76
+    },
+    {
+      "cite_key": "giordano2018bernsteinvon",
+      "title": "Bernstein-von Mises theorems and uncertainty quantification for linear inverse problems",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'Bernstein--von Mises Theorems and Uncertainty Quantification for Linear Inverse Problems'",
+      "relevance_score": 0.52
+    },
+    {
+      "cite_key": "karniadakis2021physicsinformed",
+      "title": "Physics-informed machine learning",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Physics-informed machine learning'",
+      "relevance_score": 0.86
+    }
+  ]
+}

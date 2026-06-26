@@ -1,0 +1,11 @@
+﻿{
+  "description": "Processed model-output files used by the Urban-CAPU-Bench manuscript analyses.",
+  "files": {
+    "results_gpu_trained_variants_structured.json": "Structured held-out model results for trained Urban-CAPU-Bench variants.",
+    "results_data_fission_cv_sensor_dropout.json": "Cross-validation and sensor-density stress-test results used for manuscript evidence tables and diagnostics.",
+    "verification_report.json": "Citation and result-consistency verification notes retained for auditability.",
+    "sanitization_report.json": "Record of lightweight sanitization checks applied before packaging."
+  },
+  "notes": "These are processed outputs, not raw training checkpoints."
+}
+

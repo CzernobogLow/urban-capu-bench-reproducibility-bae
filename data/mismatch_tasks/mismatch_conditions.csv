@@ -1,0 +1,14 @@
+﻿condition_id,stress_family,lateral_multiplier,axial_multiplier,advection_multiplier,wind_rotation_deg,background_strength,heavy_tail_weight,obstacle_shadow,sensor_noise_cv,description
+nominal,nominal,1.0,1.0,1.0,0.0,0.0,0.0,False,0.0,Original forward generator.
+lateral_narrow_0p6,lateral_spread,0.6,1.0,1.0,0.0,0.0,0.0,False,0.0,Narrower lateral plume than inverse basis.
+lateral_wide_1p6,lateral_spread,1.6,1.0,1.0,0.0,0.0,0.0,False,0.0,Wider lateral plume than inverse basis.
+axial_short_0p7,axial_advection,1.0,0.7,0.8,0.0,0.0,0.0,False,0.0,Shorter effective downwind spread and travel.
+axial_long_1p5,axial_advection,1.0,1.5,1.25,0.0,0.0,0.0,False,0.0,Longer effective downwind spread and travel.
+wind_rot_pos20,wind_direction,1.0,1.0,1.0,20.0,0.0,0.0,False,0.0,Forward generator wind rotated +20 degrees; inverse uses nominal wind.
+wind_rot_neg20,wind_direction,1.0,1.0,1.0,-20.0,0.0,0.0,False,0.0,Forward generator wind rotated -20 degrees; inverse uses nominal wind.
+background_gradient,background,1.0,1.0,1.0,0.0,0.12,0.0,False,0.0,Low-frequency background concentration gradient.
+heavy_lateral_tail,non_gaussian_tail,1.0,1.0,1.0,0.0,0.0,0.22,False,0.0,Gaussian core plus heavier lateral tail.
+obstacle_shadow,obstacle_surrogate,1.0,1.0,1.0,0.0,0.0,0.0,True,0.0,Simple downwind obstacle-shadow attenuation surrogate.
+sensor_noise_10pct,sensor_noise,1.0,1.0,1.0,0.0,0.0,0.0,False,0.1,Sensor observations perturbed by 10 percent of active-sensor peak.
+
+

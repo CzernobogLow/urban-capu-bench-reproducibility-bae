@@ -1,0 +1,19 @@
+﻿estimator,region_policy,sensor_count,tasks,coverage,coverage_ci95,region_area_km2,region_area_km2_ci95,domain_clipped_area_over_domain,domain_clipped_area_over_domain_ci95,free_air_clipped_area_over_free_air,free_air_clipped_area_over_free_air_ci95,radius_km,radius_km_ci95,source
+CAPU,reported learned region,3,30,0.1666666666666666,0.1356409504277753,2.808719087593777,0.5246314319355271,0.1230649594907407,0.0229869004002199,0.121793251906968,0.0219700996175841,0.9717389377211968,0.0905184453742726,uq_clipped_area_summary.csv
+CAPU,reported learned region,5,30,0.0,0.0,1.3165690147842222,0.3284711952088905,0.0576859085648148,0.0143920744907558,0.0553886471056202,0.0128788441188338,0.661660595440285,0.07930192401800812,uq_clipped_area_summary.csv
+CAPU,reported learned region,10,30,0.0,0.0,0.6097871535651795,0.131042658533555,0.0267180266203703,0.0057416775978856,0.0267911460526931,0.0057733272920201,0.4494662337287999,0.04373711431336061,uq_clipped_area_summary.csv
+CAPU,reported learned region,20,30,0.0333333333333333,0.0653333333333333,0.3609028611597354,0.0365392436175956,0.0158130787037037,0.0016009790923855,0.014956245027844,0.0017158569424108,0.3374547981171826,0.017349589766021228,uq_clipped_area_summary.csv
+CAPU,sensor-conditional fold conformal,3,30,0.9,,,,0.9197952835648148,,0.91715101314989,,4.145121946252766,,conformal_uq_sensor_conditional.csv
+CAPU,sensor-conditional fold conformal,5,30,0.9333333333333332,,,,0.9140082465277778,,0.9095184613224764,,4.1226336949778775,,conformal_uq_sensor_conditional.csv
+CAPU,sensor-conditional fold conformal,10,30,0.9333333333333332,,,,0.8580186631944444,,0.8526510365482708,,4.047664319518308,,conformal_uq_sensor_conditional.csv
+CAPU,sensor-conditional fold conformal,20,30,0.9,,,,0.7517505787037037,,0.7440497917544105,,3.217916417575061,,conformal_uq_sensor_conditional.csv
+Open / masked Gaussian,sensor-conditional fold conformal,3,30,0.9,,,,0.8544885706018519,,0.84054471430577,,3.51691107687256,,conformal_uq_sensor_conditional.csv
+Open / masked Gaussian,sensor-conditional fold conformal,5,30,0.9333333333333332,,,,0.7659143518518519,,0.7515700313538304,,3.212264613565902,,conformal_uq_sensor_conditional.csv
+Open / masked Gaussian,sensor-conditional fold conformal,10,30,0.9333333333333332,,,,0.7680519386574074,,0.757110767934859,,3.1194469355833667,,conformal_uq_sensor_conditional.csv
+Open / masked Gaussian,sensor-conditional fold conformal,20,30,0.9333333333333332,,,,0.4382631655092593,,0.4250830642519537,,2.082688101178186,,conformal_uq_sensor_conditional.csv
+Wind-upwind ray,sensor-conditional fold conformal,3,30,0.9333333333333332,,,,0.8699797453703704,,0.8560438017689176,,3.6011009255455595,,conformal_uq_sensor_conditional.csv
+Wind-upwind ray,sensor-conditional fold conformal,5,30,0.9333333333333332,,,,0.8223705150462963,,0.8095278206748093,,3.4411833956786224,,conformal_uq_sensor_conditional.csv
+Wind-upwind ray,sensor-conditional fold conformal,10,30,0.9333333333333332,,,,0.7982421875,,0.7884505592213018,,3.2403490740879297,,conformal_uq_sensor_conditional.csv
+Wind-upwind ray,sensor-conditional fold conformal,20,30,0.9,,,,0.4325629340277778,,0.4193925780336001,,2.0427195760529164,,conformal_uq_sensor_conditional.csv
+
+

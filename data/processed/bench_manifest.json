@@ -1,0 +1,27 @@
+﻿{
+  "cache_dir": "<LOCAL_PROJECT_ROOT>\\artifacts\\capu-restart-expert-route\\stage-10\\experiment\\urban_capu_cache",
+  "project_root": "<LOCAL_PROJECT_ROOT>",
+  "buildings_count": 11247,
+  "building_mask_shape": [
+    96,
+    96
+  ],
+  "building_mask_fraction": 0.2271050347222222,
+  "sensors_count": 40,
+  "sensors_inside_osm_bbox": 21,
+  "meteorology_rows": 17568,
+  "scenario_count": 30,
+  "sources": {
+    "osm": "datasets/urban_capu_bench/osm_chicago_uic/raw/osm_buildings_chicago_uic_bbox_overpass.json",
+    "aot": "datasets/array_of_things_chicago/raw/aot_locations_chicago.csv",
+    "asos": "datasets/noaa_chicago_meteorology/raw/asos_ord_2024.csv; asos_mdw_2024.csv",
+    "isd_lite_fallback": "datasets/noaa_chicago_meteorology/raw/isd_lite_*_2024_brown_mirror.gz"
+  },
+  "limitations": [
+    "AoT pollutant concentration slices are not used yet; AoT currently provides sensor layout and environmental context.",
+    "Sources are synthetic controlled releases over real OSM geometry and real meteorological forcing.",
+    "This cache is suitable for Urban-CAPU-Bench benchmark construction, not direct real accident reconstruction."
+  ]
+}
+
+

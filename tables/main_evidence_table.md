@@ -1,0 +1,15 @@
+﻿| Method | Role | Source error (m) | Wall leakage | Free-air RMSE | Near-wall RMSE | Mass-loss ratio | UQ coverage / area | Observed result | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CAPU full | Reference hard path-blocking model | 2427 ± 178 | 0.0008 | 0.167 | 0.168 | 0.317 | 0.050 / 0.063 | Low leakage but weak source localization and under-calibrated source regions. | Boundary support improves one failure mode, not overall inversion accuracy. |
+| Masked Gaussian plume | Post-hoc mask stress baseline | 1400 ± 188 | 0.0000 | 0.108 | 0.108 | 0.280 | NA | Lower source error and zero mask-defined leakage; strongest practical baseline in current metrics. | Wall leakage alone is insufficient as a success criterion. |
+| Open Gaussian plume | Open-domain classical inverse baseline | 1400 ± 188 | 0.2802 | 0.108 | 0.108 | 0.000 | NA | Same source estimate as masked Gaussian but high wall leakage without post-hoc masking. | Point localization and physical support must be evaluated separately. |
+| Wind-upwind ray | Simple physics-informed scale check | 1445 ± 185 | 0.2894 | 0.112 | 0.112 | 0.000 | NA | Simple wind-informed rule outperforms CAPU on point error but leaks through buildings. | Trivial physics-informed baselines are necessary for source-error scale. |
+| Highest-concentration sensor | Observation-only scale check | 1699 ± 214 | 0.2523 | 0.118 | 0.118 | 0.000 | NA | Observation-only rule improves on CAPU source error but has high leakage. | Sparse observations can dominate simple source heuristics. |
+| Sensor centroid | Spatial-statistical scale check | 2223 ± 188 | 0.3108 | 0.130 | 0.131 | 0.000 | NA | Spatial centroid remains close to CAPU scale and has high leakage. | Spatial scale checks prevent overclaiming learned localization. |
+| Random free-air source | Trivial localization scale check | 2480 ± 207 | 0.1716 | 0.130 | 0.131 | 0.000 | NA | CAPU is close to random free-air source by point error. | Pilot benchmark exposes weak localization separation. |
+| No hard boundary PINN | Geometry-removal neural comparator | 1744 ± 133 | 0.2936 | 0.169 | 0.171 | -0.083 | 0.833 / 0.849 | Lower point error than CAPU but severe wall leakage and very large reported regions. | Lower source error can coexist with invalid support. |
+| Soft-penalty PINN | Soft boundary-penalty comparator | 2353 ± 178 | 0.0183 | 0.170 | 0.171 | 0.221 | 0.067 / 0.072 | Similar source error to CAPU with larger residual wall leakage. | Soft penalties do not guarantee physical support validity. |
+| Global temporal pooling | Retrospective temporal comparator | 2440 ± 176 | 0.0243 | 0.173 | 0.173 | 0.215 | 0.025 / 0.033 | Retrospective comparator does not rescue localization and is not online-valid. | Temporal access is a distinct benchmark axis. |
+| Split conformal UQ | Calibration stress comparator | 2368 ± 172 | 0.0219 | 0.171 | 0.172 | 0.221 | 0.025 / 0.058 | Original regions remain under-calibrated; area reporting is required. | Calibration must be judged with source-region area burden. |
+
+

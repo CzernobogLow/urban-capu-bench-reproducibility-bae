@@ -1,0 +1,9 @@
+﻿comparison,baseline,metric,n_pairs,cluster_unit,clusters,mean_difference,ci95_low,ci95_high,positive_favors_baseline
+CAPU_full - classical_gaussian_plume_open,classical_gaussian_plume_open,source_localization_error_m,120,base_scenario_index,30,1027.1566978668386,755.2144123756259,1349.7137269538725,True
+CAPU_full - masked_gaussian_plume,masked_gaussian_plume,source_localization_error_m,120,base_scenario_index,30,1027.1566978668386,751.5402061751707,1321.5410453245065,True
+CAPU_full - wind_upwind_ray,wind_upwind_ray,source_localization_error_m,120,base_scenario_index,30,982.4908626209491,719.7150344191828,1265.0815200718432,True
+CAPU_full - highest_concentration_sensor,highest_concentration_sensor,source_localization_error_m,120,base_scenario_index,30,728.0267972305243,398.1460199569873,1083.8151116443355,True
+CAPU_full - sensor_centroid,sensor_centroid,source_localization_error_m,120,base_scenario_index,30,204.43938803047237,-128.18382621751203,552.6077548403922,True
+CAPU_full - random_free_air_source,random_free_air_source,source_localization_error_m,120,base_scenario_index,30,-53.20976315182327,-320.98006224278794,233.5670788635262,True
+
+

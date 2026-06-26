@@ -1,0 +1,31 @@
+{
+  "title": "Urban-CAPU-Bench Reproducibility Package",
+  "upload_type": "dataset",
+  "publication_date": "2026-06-26",
+  "description": "Processed data, result tables, figure assets, and lightweight scripts supporting the Urban-CAPU-Bench manuscript prepared for Building and Environment.",
+  "creators": [
+    {
+      "name": "Luo, Chuanxu"
+    },
+    {
+      "name": "Luo, Yuanting"
+    },
+    {
+      "name": "Yao, Haoyi"
+    },
+    {
+      "name": "Yang, Yuqin"
+    }
+  ],
+  "keywords": [
+    "urban air pollution",
+    "source inversion",
+    "building geometry",
+    "uncertainty calibration",
+    "sparse sensors",
+    "reproducibility"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng"
+}
